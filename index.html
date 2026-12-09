@@ -570,6 +570,64 @@
         .card, .stats { border-radius: 0; }
       }
     </style>
+
+    <!-- Structured data: the three live digital products, so Google can show
+         them in search and shopping results without any social promotion. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Product",
+          "@id": "https://jordanlipscomb.com/#instagram-guide",
+          "name": "Instagram Content Creation: Step-by-Step",
+          "description": "A 12-page step-by-step system for growing on Instagram, plus a 30-day content calendar with a different idea for every day.",
+          "brand": { "@type": "Brand", "name": "Jordan Lipscomb" },
+          "author": { "@id": "https://jordanlipscomb.com/#jordan-lipscomb" },
+          "url": "https://jordanlipscomb.gumroad.com/l/nviqp",
+          "offers": {
+            "@type": "Offer",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://jordanlipscomb.gumroad.com/l/nviqp"
+          }
+        },
+        {
+          "@type": "Product",
+          "@id": "https://jordanlipscomb.com/#tiktok-guide",
+          "name": "TikTok Content Creation: Step-by-Step",
+          "description": "A 12-page step-by-step system for growing on TikTok, built from 1,000 posts and 300,000 likes, plus a 30-day content calendar with a different idea for every day.",
+          "brand": { "@type": "Brand", "name": "Jordan Lipscomb" },
+          "author": { "@id": "https://jordanlipscomb.com/#jordan-lipscomb" },
+          "url": "https://jordanlipscomb.gumroad.com/l/etrzqv",
+          "offers": {
+            "@type": "Offer",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://jordanlipscomb.gumroad.com/l/etrzqv"
+          }
+        },
+        {
+          "@type": "Product",
+          "@id": "https://jordanlipscomb.com/#facebook-guide",
+          "name": "Facebook Content Creation: Step-by-Step",
+          "description": "A 12-page step-by-step system for growing on Facebook, plus a 30-day content calendar with a different idea for every day.",
+          "brand": { "@type": "Brand", "name": "Jordan Lipscomb" },
+          "author": { "@id": "https://jordanlipscomb.com/#jordan-lipscomb" },
+          "url": "https://jordanlipscomb.gumroad.com/l/rgrmad",
+          "offers": {
+            "@type": "Offer",
+            "price": "19",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://jordanlipscomb.gumroad.com/l/rgrmad"
+          }
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <header class="nav">
