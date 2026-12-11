@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jordanlipscomb.com/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Twilight Editorial — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-bw-portrait.jpg</image:loc><image:title>Profile in Monochrome — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-tactical.jpg</image:loc><image:title>Tactical, on set — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-tactical-closeup.jpg</image:loc><image:title>Lookout, on set — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-character-front.jpg</image:loc><image:title>Aftermath I, character and SFX — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-character-profile.jpg</image:loc><image:title>Aftermath II, character and SFX — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/alley-awakening.webp</image:loc><image:title>The Alley Awakening — anime series illustration</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/instagram-cover.jpg</image:loc><image:title>Instagram Content Creation: Step-by-Step guide</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/tiktok-cover.jpg</image:loc><image:title>TikTok Content Creation: Step-by-Step guide</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/facebook-cover.jpg</image:loc><image:title>Facebook Content Creation: Step-by-Step guide</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/bundle-cover.jpg</image:loc><image:title>The Creator Guide Bundle</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/analyzer-cover.jpg</image:loc><image:title>Rental Property Deal Analyzer spreadsheet</image:title></image:image>
   </url>
 </urlset>
