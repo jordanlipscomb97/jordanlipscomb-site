@@ -9,14 +9,75 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Twilight Editorial — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-bw-portrait.jpg</image:loc><image:title>Profile in Monochrome — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-sunset-tracks.jpg</image:loc><image:title>Jordan Lipscomb on railroad tracks at sunset</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-monarch-pass.jpg</image:loc><image:title>Jordan Lipscomb in snow at Monarch Pass</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/about.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-bw-portrait.jpg</image:loc><image:title>Profile in Monochrome — Jordan Lipscomb</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/portfolio.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Twilight Editorial — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-bw-portrait.jpg</image:loc><image:title>Profile in Monochrome — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-tactical.jpg</image:loc><image:title>Tactical, on set — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-tactical-closeup.jpg</image:loc><image:title>Lookout, on set — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-character-front.jpg</image:loc><image:title>Aftermath I, character and SFX — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-character-profile.jpg</image:loc><image:title>Aftermath II, character and SFX — Jordan Lipscomb</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/shop.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Cinematic Photo Pack — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/instagram-cover.jpg</image:loc><image:title>Instagram Content Creation: Step-by-Step guide</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/tiktok-cover.jpg</image:loc><image:title>TikTok Content Creation: Step-by-Step guide</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/facebook-cover.jpg</image:loc><image:title>Facebook Content Creation: Step-by-Step guide</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/bundle-cover.jpg</image:loc><image:title>The Creator Guide Bundle</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/credits.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/creator.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/blog.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-sunset-tracks.jpg</image:loc><image:title>Jordan Lipscomb on railroad tracks at sunset</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-monarch-pass.jpg</image:loc><image:title>Jordan Lipscomb in snow at Monarch Pass</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/profiles.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/knowledge-panel.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-growing-on-tiktok.html</loc>
