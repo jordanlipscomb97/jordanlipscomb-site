@@ -7,7 +7,7 @@
     <link rel="icon" href="assets/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <title>Jordan Lipscomb — Fashion Model, Actor &amp; Creator | Official Website</title>
-    <meta name="description" content="Official website of Jordan Lipscomb, American fashion model and actor — Vogue Italia, Glitz Magazine. Creator of The Alley Awakening anime and founder of MossMeter." />
+    <meta name="description" content="Official website of Jordan Lipscomb, American fashion model and actor — Vogue Italia, Glitz Magazine. Founder of MossMeter." />
     <meta name="author" content="Jordan Lipscomb" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://jordanlipscomb.com/" />
@@ -16,12 +16,12 @@
     <meta property="profile:first_name" content="Jordan" />
     <meta property="profile:last_name" content="Lipscomb" />
     <meta property="og:title" content="Jordan Lipscomb — Fashion Model, Actor &amp; Creator" />
-    <meta property="og:description" content="American fashion model and actor. Vogue Italia · Glitz Magazine · ZAC Crotty Productions. Creator of The Alley Awakening and founder of MossMeter." />
-    <meta property="og:image" content="https://jordanlipscomb.com/assets/alley-awakening.webp" />
+    <meta property="og:description" content="American fashion model and actor. Vogue Italia · Glitz Magazine · ZAC Crotty Productions. Founder of MossMeter." />
+    <meta property="og:image" content="https://jordanlipscomb.com/assets/portfolio-twilight.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Jordan Lipscomb — Fashion Model, Actor &amp; Creator" />
-    <meta name="twitter:description" content="American fashion model and actor known for fashion, lifestyle content, and visual storytelling. Creator of The Alley Awakening and founder of MossMeter." />
-    <meta name="twitter:image" content="https://jordanlipscomb.com/assets/alley-awakening.webp" />
+    <meta name="twitter:description" content="American fashion model and actor known for fashion, lifestyle content, and visual storytelling. Founder of MossMeter." />
+    <meta name="twitter:image" content="https://jordanlipscomb.com/assets/portfolio-twilight.jpg" />
 
     <!-- Structured data: one connected graph telling search engines exactly who
          Jordan Lipscomb is, what he does, and which profiles are his. -->
@@ -36,7 +36,7 @@
           "name": "Jordan Lipscomb — Official Website",
           "description": "Official website and biography of Jordan Lipscomb, American fashion model and actor.",
           "mainEntity": { "@id": "https://jordanlipscomb.com/#jordan-lipscomb" },
-          "dateModified": "2026-12-10T23:07:43-07:00"
+          "dateModified": "2026-12-14T02:27:00-07:00"
         },
         {
           "@type": "Person",
@@ -55,7 +55,7 @@
             { "@type": "Place", "name": "Crested Butte, Colorado" },
             { "@type": "Place", "name": "Minneapolis–Saint Paul, Minnesota" }
           ],
-          "knowsAbout": ["Fashion modeling", "Acting", "Visual storytelling", "Video editing", "Anime creation", "Rental property investing"],
+          "knowsAbout": ["Fashion modeling", "Acting", "Visual storytelling", "Video editing", "Rental property investing"],
           "image": [
             "https://jordanlipscomb.com/assets/portfolio-twilight.jpg",
             "https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg",
@@ -72,8 +72,7 @@
             "https://www.facebook.com/jordanlipscombofficial",
             "https://mossmetertools.com"
           ],
-          "founder": { "@id": "https://jordanlipscomb.com/#mossmeter" },
-          "creator": { "@id": "https://jordanlipscomb.com/#alley-awakening" }
+          "founder": { "@id": "https://jordanlipscomb.com/#mossmeter" }
         },
         {
           "@type": "Organization",
@@ -83,16 +82,6 @@
           "description": "Free rental-yield, cap-rate, and solar-payback calculators for property investors.",
           "founder": { "@id": "https://jordanlipscomb.com/#jordan-lipscomb" },
           "address": { "@type": "PostalAddress", "addressLocality": "Gunnison", "addressRegion": "CO", "addressCountry": "US" }
-        },
-        {
-          "@type": "CreativeWorkSeries",
-          "@id": "https://jordanlipscomb.com/#alley-awakening",
-          "url": "https://jordanlipscomb.com/#alley-awakening",
-          "name": "The Alley Awakening",
-          "description": "An eight-episode anime series created solo by Jordan Lipscomb, released daily November 22–29, 2026, in which his shadow comes alive in a city alley.",
-          "creator": { "@id": "https://jordanlipscomb.com/#jordan-lipscomb" },
-          "startDate": "2026-11-22",
-          "endDate": "2026-11-29"
         },
         {
           "@type": "FAQPage",
@@ -111,7 +100,7 @@
             {
               "@type": "Question",
               "name": "What has Jordan Lipscomb created?",
-              "acceptedAnswer": { "@type": "Answer", "text": "He created The Alley Awakening, an eight-episode anime series released November 22–29, 2026, and he is the founder of MossMeter, a free suite of rental-yield, cap-rate, and solar-payback calculators headquartered in Gunnison, Colorado." }
+              "acceptedAnswer": { "@type": "Answer", "text": "He is the founder of MossMeter, a free suite of rental-yield, cap-rate, and solar-payback calculators headquartered in Gunnison, Colorado." }
             },
             {
               "@type": "Question",
@@ -331,11 +320,12 @@
       /* ---------- Stats ---------- */
       .stats {
         margin-top: 18px; background: var(--panel); border: 1px solid var(--line);
-        border-radius: var(--radius); display: grid; grid-template-columns: repeat(3, 1fr); overflow: hidden;
+        border-radius: var(--radius); display: grid; grid-template-columns: repeat(6, 1fr); overflow: hidden;
       }
       .stat { padding: clamp(20px, 3.4vw, 32px); border-left: 1px solid var(--line); }
-      .stat:nth-child(3n+1) { border-left: none; }
-      .stat:nth-child(n+4) { border-top: 1px solid var(--line); }
+      .stat:nth-child(-n+3) { grid-column: span 2; }
+      .stat:nth-child(n+4) { grid-column: span 3; border-top: 1px solid var(--line); }
+      .stat:nth-child(1), .stat:nth-child(4) { border-left: none; }
       .stat .num {
         font-family: var(--display); font-weight: 500; color: var(--coral);
         font-size: clamp(36px, 5.6vw, 58px); line-height: 1; display: block; letter-spacing: .01em;
@@ -349,6 +339,8 @@
       @media (max-width: 700px) {
         .stats { grid-template-columns: 1fr 1fr; }
         .stat { border-left: none; border-top: none; }
+        .stat:nth-child(-n+3), .stat:nth-child(n+4) { grid-column: auto; }
+        .stat:last-child { grid-column: 1 / -1; }
         .stat:nth-child(even) { border-left: 1px solid var(--line); }
         .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
       }
@@ -402,18 +394,6 @@
       .credit-list p { margin: 0; font-weight: 600; font-size: 15.5px; }
       .credit-list p span { display: block; font-weight: 500; color: var(--ink-2); font-size: 14px; }
 
-      /* ---------- Alley ---------- */
-      .alley { padding: 0 !important; }
-      .alley figure { margin: 0; }
-      .alley img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; }
-      .alley figcaption { font-size: 12.5px; color: var(--ink-3); padding: 12px clamp(24px, 4vw, 42px) 0; }
-      .alley-body { padding: clamp(20px, 4vw, 34px) clamp(24px, 4vw, 42px) clamp(26px, 4vw, 40px); }
-      .episodes { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 34px; }
-      @media (max-width: 700px) { .episodes { grid-template-columns: 1fr; } }
-      .episodes li { display: flex; gap: 14px; padding: 10px 0; border-top: 1px solid var(--line); align-items: baseline; }
-      .episodes .ep-no { flex: 0 0 auto; font-family: var(--display); font-weight: 500; font-size: 22px; color: var(--coral); width: 30px; }
-      .episodes .ep-title { font-weight: 700; font-size: 15.5px; }
-      .episodes .ep-date { display: block; font-weight: 500; font-size: 13px; color: var(--ink-3); }
 
       /* ---------- Portfolio ---------- */
       .portfolio { padding: 0 !important; overflow: hidden; }
@@ -797,7 +777,6 @@
           <a href="#digital-products">Shop</a>
           <a href="#credits">Credits</a>
           <a href="#creator">Creator</a>
-          <a href="#alley-awakening">The Alley Awakening</a>
           <a href="#mossmeter">MossMeter</a>
           <a href="#profiles">Profiles</a>
           <a href="#knowledge-panel">Knowledge Panel</a>
@@ -828,7 +807,7 @@
           </div>
         </div>
         <div class="hero-rest">
-          <p class="hero-lede">Jordan Lipscomb is a fashion model and actor whose profiles also list him as an artist, blogger, author, and social media content creator. He posts daily across TikTok, Instagram, and Facebook — vlogs, fashion, trending formats, and cinematic edits — and is the solo creator of the eight-episode anime series <a href="#alley-awakening"><i>The Alley Awakening</i></a> and the founder of <a href="#mossmeter">MossMeter</a>, a free rental-property calculator suite.</p>
+          <p class="hero-lede">Jordan Lipscomb is a fashion model and actor whose profiles also list him as an artist, blogger, author, and social media content creator. He posts daily across TikTok, Instagram, and Facebook — vlogs, fashion, trending formats, and cinematic edits — and is the founder of <a href="#mossmeter">MossMeter</a>, a free rental-property calculator suite.</p>
           <ul class="roles">
             <li>Fashion Model</li>
             <li>Actor</li>
@@ -857,7 +836,6 @@
         <div class="stat"><span class="num">1,000</span><span class="lbl">TikTok posts</span></div>
         <div class="stat"><span class="num">307K</span><span class="lbl">TikTok likes</span></div>
         <div class="stat"><span class="num">393</span><span class="lbl">Instagram posts</span></div>
-        <div class="stat"><span class="num">8</span><span class="lbl">Alley Awakening episodes</span></div>
       </div>
       <p class="stats-note">Follower and post counts as of December 8, 2026.</p>
 
@@ -1134,29 +1112,7 @@
           <div class="niche"><span class="n">01</span><h3>Vlogs</h3><p>Daily life in Colorado and Minnesota, on camera as it happens.</p></div>
           <div class="niche"><span class="n">02</span><h3>Fashion</h3><p>Fits, styling, and the model side of the feed.</p></div>
           <div class="niche"><span class="n">03</span><h3>Trending</h3><p>Trending sounds and formats, posted daily — TikTok passed 1,000 posts on December 7, 2026.</p></div>
-          <div class="niche"><span class="n">04</span><h3>Cinematic Edits</h3><p>Film-style edits and visual storytelling — the Alley Awakening craft.</p></div>
-        </div>
-      </section>
-
-      <!-- ALLEY AWAKENING -->
-      <section class="card alley" id="alley-awakening" aria-labelledby="alley-h">
-        <figure>
-          <img src="assets/alley-awakening.webp" alt="Anime-style illustration for The Alley Awakening: a lone figure in a long coat stands in a lamplit brick alley as a living shadow unfurls across the wet cobblestones" width="2352" height="1008" />
-          <figcaption>Illustration in the world of <i>The Alley Awakening</i> — Jordan's solo anime series, built from his own photo, one episode a day.</figcaption>
-        </figure>
-        <div class="alley-body">
-          <h2 id="alley-h">The Alley Awakening</h2>
-          <p class="section-sub" style="margin-bottom:0">An eight-episode anime series Jordan created by himself, released daily November 22–29, 2026. His shadow comes alive in a city alley — and by the finale, light and shadow fold into one.</p>
-          <ol class="episodes">
-            <li><span class="ep-no">1</span><span><span class="ep-title">Series Premiere</span><span class="ep-date">Nov 22, 2026</span></span></li>
-            <li><span class="ep-no">2</span><span><span class="ep-title">The Whispering Shadow</span><span class="ep-date">Nov 23, 2026 · His shadow is alive</span></span></li>
-            <li><span class="ep-no">3</span><span><span class="ep-title">The Shadows Awaken</span><span class="ep-date">Nov 24, 2026</span></span></li>
-            <li><span class="ep-no">4</span><span><span class="ep-title">The Betrayal</span><span class="ep-date">Nov 25, 2026 · His own shadow turns on him</span></span></li>
-            <li><span class="ep-no">5</span><span><span class="ep-title">The Reflection Lies</span><span class="ep-date">Nov 26, 2026 · In the mirror, he is the shadow</span></span></li>
-            <li><span class="ep-no">6</span><span><span class="ep-title">The Kneeling Horde</span><span class="ep-date">Nov 27, 2026</span></span></li>
-            <li><span class="ep-no">7</span><span><span class="ep-title">The Duality</span><span class="ep-date">Nov 28, 2026 · The alley splits in two</span></span></li>
-            <li><span class="ep-no">8</span><span><span class="ep-title">The Awakening Complete</span><span class="ep-date">Nov 29, 2026 · Series finale</span></span></li>
-          </ol>
+          <div class="niche"><span class="n">04</span><h3>Cinematic Edits</h3><p>Film-style edits and visual storytelling.</p></div>
         </div>
       </section>
 
@@ -1224,7 +1180,7 @@
             <span class="step-no" aria-hidden="true">1</span>
             <div>
               <h3>An official website with structured data</h3>
-              <p>This page carries a connected schema.org graph — Person, ProfilePage, Organization (MossMeter), CreativeWorkSeries (The Alley Awakening), and FAQ — with Jordan's name, birth date, professions, credits, and official profiles declared in machine-readable form. It lives at jordanlipscomb.com, with that domain set as the canonical address in the page's structured data.</p>
+              <p>This page carries a connected schema.org graph — Person, ProfilePage, Organization (MossMeter), and FAQ — with Jordan's name, birth date, professions, credits, and official profiles declared in machine-readable form. It lives at jordanlipscomb.com, with that domain set as the canonical address in the page's structured data.</p>
             </div>
             <span class="status done">Done — this page</span>
           </li>
@@ -1325,7 +1281,7 @@
         </div>
         <div class="faq-item">
           <h3>What has Jordan Lipscomb created?</h3>
-          <p>He created <a href="#alley-awakening"><i>The Alley Awakening</i></a>, an eight-episode anime series released November 22–29, 2026, and he is the founder of <a href="#mossmeter">MossMeter</a>, a free suite of rental-yield, cap-rate, and solar-payback calculators headquartered in Gunnison, Colorado.</p>
+          <p>He is the founder of <a href="#mossmeter">MossMeter</a>, a free suite of rental-yield, cap-rate, and solar-payback calculators headquartered in Gunnison, Colorado.</p>
         </div>
         <div class="faq-item">
           <h3>Where can you follow Jordan Lipscomb?</h3>
