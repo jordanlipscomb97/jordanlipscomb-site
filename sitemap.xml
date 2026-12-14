@@ -66,6 +66,12 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
   </url>
   <url>
+    <loc>https://jordanlipscomb.com/youtube.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://jordanlipscomb.com/blog.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
