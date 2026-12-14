@@ -19,6 +19,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-bw-portrait.jpg</image:loc><image:title>Profile in Monochrome — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/about-film-shoot.jpg</image:loc><image:title>Jordan Lipscomb shot on film by Spencer V. Bailey</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/portfolio.html</loc>
@@ -32,6 +33,10 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-tactical-closeup.jpg</image:loc><image:title>Lookout, on set — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-character-front.jpg</image:loc><image:title>Aftermath I, character and SFX — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-character-profile.jpg</image:loc><image:title>Aftermath II, character and SFX — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-cardigan.jpg</image:loc><image:title>The Cardigan, studio portrait — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-pondering.jpg</image:loc><image:title>Pondering, editorial portrait — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-street-polo.jpg</image:loc><image:title>Street Style, on set in Crested Butte — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-vinotok.jpg</image:loc><image:title>Vinotok character portrait, Crested Butte — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/shop.html</loc>
