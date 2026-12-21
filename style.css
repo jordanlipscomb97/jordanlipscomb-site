@@ -668,3 +668,17 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       .yt-short:hover h3 { color: var(--coral); }
       .yt-short-date { margin: auto 0 0; font-family: var(--display); font-size: 11.5px;
         font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--coral); }
+
+      /* ---------- POV series page ---------- */
+      .pov-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; }
+      @media (max-width: 1024px) { .pov-grid { grid-template-columns: repeat(2, 1fr); } }
+      .pov-item { margin: 0; background: var(--panel-2); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 12px; transition: border-color .2s ease; }
+      .pov-item:hover { border-color: var(--coral); }
+      .pov-item video { display: block; width: 100%; max-width: 100%; height: auto;
+        aspect-ratio: 9 / 16; object-fit: cover; background: #000;
+        border: 1px solid var(--line); border-radius: var(--radius); }
+      .pov-item h2 { margin: 14px 0 6px; font-family: var(--display); font-weight: 500;
+        text-transform: uppercase; letter-spacing: .04em; font-size: 16px; line-height: 1.2; color: var(--ink); }
+      .pov-item:hover h2 { color: var(--coral); }
+      .pov-item figcaption p { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.55; }
