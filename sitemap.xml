@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jordanlipscomb.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Twilight Editorial — Jordan Lipscomb</image:title></image:image>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/about.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-bw-portrait.jpg</image:loc><image:title>Profile in Monochrome — Jordan Lipscomb</image:title></image:image>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/portfolio.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Twilight Editorial — Jordan Lipscomb</image:title></image:image>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/shop.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Cinematic Photo Pack — Jordan Lipscomb</image:title></image:image>
@@ -53,27 +53,27 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/credits.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/creator.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/youtube.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
@@ -82,19 +82,19 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/profiles.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/knowledge-panel.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-growing-on-tiktok.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-cinematic-photos-crested-butte.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-sunset-tracks.jpg</image:loc><image:title>Jordan Lipscomb on railroad tracks at sunset</image:title></image:image>
@@ -111,7 +111,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-modeling-small-mountain-town.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-monarch-pass.jpg</image:loc><image:title>Jordan Lipscomb in snow at Monarch Pass</image:title></image:image>
@@ -119,28 +119,28 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-black-and-white-outfits-men.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-black-white-menswear.jpg</image:loc><image:title>Black and white menswear portrait — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-how-to-wear-black-turtleneck-men.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-black-turtleneck-men-style.jpg</image:loc><image:title>Black turtleneck outfit for men — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog-editorial-photoshoot-ideas-male-models.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-editorial-male-model-poses.jpg</image:loc><image:title>Editorial male model pose with blue parasol — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/pov-series.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/pov-you-saw-me-first.jpg</image:loc><image:title>POV: you saw me first — Jordan Lipscomb</image:title></image:image>
