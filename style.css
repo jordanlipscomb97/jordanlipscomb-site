@@ -464,7 +464,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       @media (max-width: 820px) { .niches { grid-template-columns: 1fr 1fr; } }
       .niche { border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; background: var(--panel-2); }
       .niche .n { font-family: var(--display); font-weight: 500; font-size: 30px; color: var(--coral); display: block; margin-bottom: 8px; line-height: 1; }
-      .niche h3 {
+      .niche h2, .niche h3 {
         margin: 0 0 6px; font-family: var(--display); font-weight: 500;
         text-transform: uppercase; letter-spacing: .06em; font-size: 19px;
       }
@@ -482,9 +482,9 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         transition: filter .35s ease; }
       .blog-card:hover .blog-card-img img { filter: grayscale(0); }
       .blog-date { font-family: var(--display); font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--coral); margin: 0 0 10px; }
-      .blog-card h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 500; text-transform: uppercase; letter-spacing: .04em; font-size: 23px; line-height: 1.15; }
-      .blog-card h3 a { color: var(--ink); text-decoration: none; }
-      .blog-card h3 a:hover { color: var(--coral); }
+      .blog-card h2, .blog-card h3 { margin: 0 0 10px; font-family: var(--display); font-weight: 500; text-transform: uppercase; letter-spacing: .04em; font-size: 23px; line-height: 1.15; }
+      .blog-card h2 a, .blog-card h3 a { color: var(--ink); text-decoration: none; }
+      .blog-card h2 a:hover, .blog-card h3 a:hover { color: var(--coral); }
       .blog-excerpt { margin: 0 0 18px; font-size: 14.5px; color: var(--ink-2); line-height: 1.65; }
       .blog-more { margin-top: auto; font-family: var(--display); font-weight: 500; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--coral); text-decoration: none; padding: 8px 0; }
       .blog-more:hover { color: var(--coral-bright); }
@@ -522,7 +522,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         border: 1.5px solid var(--coral); display: grid; place-items: center;
         font-family: var(--display); font-weight: 500; font-size: 18px; color: var(--coral);
       }
-      .roadmap h3 {
+      .roadmap h2, .roadmap h3 {
         margin: 2px 0 4px; font-family: var(--display); font-weight: 500;
         text-transform: uppercase; letter-spacing: .05em; font-size: 19px;
       }
