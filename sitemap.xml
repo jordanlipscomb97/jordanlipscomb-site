@@ -148,4 +148,25 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/pov-we-met-in-a-train-station.jpg</image:loc><image:title>POV: we met in a train station — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/pov-im-your-new-neighbor.jpg</image:loc><image:title>POV: I'm your new neighbor — Jordan Lipscomb</image:title></image:image>
   </url>
+  <url>
+    <loc>https://jordanlipscomb.com/blog-mens-winter-fashion.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-mens-winter-fashion-fur-hood.jpg</image:loc><image:title>Men's winter fashion fur hood — Jordan Lipscomb</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/blog-mens-closet-essentials.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-mens-closet-essentials-white-tee.jpg</image:loc><image:title>Men's closet essentials white tee — Jordan Lipscomb</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/blog-accessories-every-man-needs.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-accessories-every-man-needs-watch.jpg</image:loc><image:title>Accessories every man needs watch — Jordan Lipscomb</image:title></image:image>
+  </url>
 </urlset>
