@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/portfolio.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-twilight.jpg</image:loc><image:title>Twilight Editorial — Jordan Lipscomb</image:title></image:image>
@@ -39,6 +39,8 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-street-polo.jpg</image:loc><image:title>Street Style, on set in Crested Butte — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-vinotok.jpg</image:loc><image:title>Vinotok character portrait, Crested Butte — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-evening-table.jpg</image:loc><image:title>Evening Table, editorial portrait at dusk — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-modern-mediterranean-style.jpg</image:loc><image:title>Maven Mags, Modern Mediterranean Style, Special Edition preview — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-quiet-luxury-timeless-charm.jpg</image:loc><image:title>Maven Mags, Quiet Luxury, Timeless Charm, Special Edition preview — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/shop.html</loc>
@@ -53,10 +55,12 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/credits.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-modern-mediterranean-style.jpg</image:loc><image:title>Maven Mags, Modern Mediterranean Style, Special Edition preview — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-quiet-luxury-timeless-charm.jpg</image:loc><image:title>Maven Mags, Quiet Luxury, Timeless Charm, Special Edition preview — Jordan Lipscomb</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/creator.html</loc>
