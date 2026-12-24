@@ -41,6 +41,11 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-evening-table.jpg</image:loc><image:title>Evening Table, editorial portrait at dusk — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-modern-mediterranean-style.jpg</image:loc><image:title>Maven Mags, Modern Mediterranean Style, Special Edition preview — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-quiet-luxury-timeless-charm.jpg</image:loc><image:title>Maven Mags, Quiet Luxury, Timeless Charm, Special Edition preview — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/just-be-magazine-mini-cooper-guy-1.jpg</image:loc><image:title>Just Be. Magazine, Mini Cooper Guy editorial p. 18 — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/just-be-magazine-mini-cooper-guy-2.jpg</image:loc><image:title>Just Be. Magazine, Mini Cooper Guy editorial p. 19 — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/marika-magazine-outdoor-fun.jpg</image:loc><image:title>MARIKA Magazine, Outdoor Fun editorial — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/amazon-prime-video-jordan-lipscomb-actor.jpg</image:loc><image:title>Amazon Prime Video actor profile (IMDb) — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/voyagela-meet-jordan-lipscomb.jpg</image:loc><image:title>VoyageLA, Meet Jordan Lipscomb interview, Dec 2021</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/shop.html</loc>
@@ -61,6 +66,12 @@
     <image:image><image:loc>https://jordanlipscomb.com/assets/portfolio-studio-coat.jpg</image:loc><image:title>The Coat, studio portrait — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-modern-mediterranean-style.jpg</image:loc><image:title>Maven Mags, Modern Mediterranean Style, Special Edition preview — Jordan Lipscomb</image:title></image:image>
     <image:image><image:loc>https://jordanlipscomb.com/assets/maven-mags-quiet-luxury-timeless-charm.jpg</image:loc><image:title>Maven Mags, Quiet Luxury, Timeless Charm, Special Edition preview — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/just-be-magazine-mini-cooper-guy-1.jpg</image:loc><image:title>Just Be. Magazine, Mini Cooper Guy editorial p. 18 — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/just-be-magazine-mini-cooper-guy-2.jpg</image:loc><image:title>Just Be. Magazine, Mini Cooper Guy editorial p. 19 — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/marika-magazine-outdoor-fun.jpg</image:loc><image:title>MARIKA Magazine, Outdoor Fun editorial — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/marika-magazine-masthead.jpg</image:loc><image:title>MARIKA Magazine masthead — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/amazon-prime-video-jordan-lipscomb-actor.jpg</image:loc><image:title>Amazon Prime Video actor profile (IMDb) — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/voyagela-meet-jordan-lipscomb.jpg</image:loc><image:title>VoyageLA, Meet Jordan Lipscomb interview, Dec 2021</image:title></image:image>
   </url>
   <url>
     <loc>https://jordanlipscomb.com/creator.html</loc>
@@ -77,7 +88,7 @@
   </url>
   <url>
     <loc>https://jordanlipscomb.com/blog.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
@@ -193,5 +204,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jordanlipscomb.com/assets/blog-mens-street-style-bridge.jpg</image:loc><image:title>Men's street style outfit ideas bridge — Jordan Lipscomb</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://jordanlipscomb.com/blog-monetizing-your-social-media.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-monetizing-your-social-media-studio.jpg</image:loc><image:title>Monetizing your social media studio set — Jordan Lipscomb</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-tiktok-fall.jpg</image:loc><image:title>Jordan Lipscomb in fall foliage, Crested Butte</image:title></image:image>
+    <image:image><image:loc>https://jordanlipscomb.com/assets/blog-male-model-poses-studio.jpg</image:loc><image:title>Male model studio portrait — Jordan Lipscomb</image:title></image:image>
   </url>
 </urlset>
